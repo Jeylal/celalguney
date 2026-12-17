@@ -1,0 +1,35 @@
+---
+title: "Global Capitalism Index"
+format: html
+editor: visual
+draft: true
+---
+
+
+```{r set up}
+
+library(tidyverse)
+library(readr)
+gci_master <- read_csv("GitHub/celalguney/posts/global capitalism index/GlobalCapitalismIndex-main/data/gci_master.csv")
+
+
+
+```
+
+
+```{r}
+
+
+gci_master |> 
+  filter(country %in% c("Switzerland"))
+
+
+```
+
+
+
+
+
+
+
+
